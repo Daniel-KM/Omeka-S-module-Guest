@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Omeka\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-09 00:00+0000\n"
-"PO-Revision-Date: 2026-11-09 00:00+0000\n"
+"PO-Revision-Date: 2026-12-07 13:04+0200\n"
 "Last-Translator: Matti Lassila <matti.lassila@gmail.com>\n"
 "Language-Team: Finnish (Finland) ([http://www.transifex.com/projects/p/"
 "omeka/](http://www.transifex.com/projects/p/omeka/)language/fi_FI/)\n"
@@ -73,7 +73,7 @@ msgstr "Sähköpostiosoite vaaditaan."
 #: src/Controller/GuestApiController.php:670
 #: src/Controller/TraitGuestController.php:524
 msgid "Invalid email."
-msgstr "Virheellinen sähköpostiosoite"
+msgstr "Virheellinen sähköpostiosoite."
 
 #: src/Controller/ApiController.php:269 src/Controller/ApiController.php:851
 #: src/Controller/GuestApiController.php:159
@@ -187,7 +187,7 @@ msgstr "Käyttäjä ei ole aktiivinen eikä voi päivittää salasanaa."
 #: src/Controller/ApiController.php:831
 #: src/Controller/GuestApiController.php:776
 msgid "Invalid token."
-msgstr "Virheellinen avain"
+msgstr "Virheellinen avain."
 
 #: src/Controller/ApiController.php:837
 #: src/Controller/GuestApiController.php:783
@@ -244,7 +244,7 @@ msgstr "Uusi salasana on tyhjä."
 #: src/Controller/ApiController.php:1052
 #: src/Controller/GuestApiController.php:1019
 msgid "Wrong password."
-msgstr "Virheellinen salasana"
+msgstr "Virheellinen salasana."
 
 #: src/Controller/ApiController.php:1081
 #: src/Controller/GuestApiController.php:1042
@@ -343,7 +343,7 @@ msgstr "Lähetä koodi uudelleen"
 
 #: view/common/dialog/register.phtml:25
 msgid "The two passwords do not match."
-msgstr "Salasanat eivät täsmää"
+msgstr "Salasanat eivät täsmää."
 
 #: view/common/guest-login-links.phtml:40
 msgid "Select your identity provider…"
@@ -603,11 +603,11 @@ msgstr "Vieras: Nollaa kaikkien vieraiden käyttöehtojen hyväksyntä"
 
 #: Module.php:1034
 msgid "Guest: Terms agreement"
-msgstr ""
+msgstr "Vieras: Käyttöehtojen hyväksyntä"
 
 #: Module.php:1035
 msgid "Reset the terms of use agreement for all guest users."
-msgstr ""
+msgstr "Nollaa kaikkien vieraskäyttäjien käyttöehtojen hyväksyntä."
 
 #: Module.php:1047
 msgid "Options to reset agreement terms"
@@ -765,7 +765,7 @@ msgstr ""
 
 #: src/Form/SiteSettingsFieldset.php:206 src/Form/SettingsFieldset.php:235
 msgid "guest_capabilities"
-msgstr ""
+msgstr "guest_capabilities"
 
 #: src/Form/SiteSettingsFieldset.php:230 src/Form/SettingsFieldset.php:259
 msgid "Subject of the email sent to administrator to notify about a new user"
@@ -1312,7 +1312,7 @@ msgstr "Uusi käyttäjä rekisteröityy: {user_email} ({url})."
 
 #: src/Controller/GuestApiController.php:191
 msgid "Role \"{role}\" is not allowed to log in via api."
-msgstr ""
+msgstr "Roolilla \"{role}\" ei ole oikeutta kirjautua API:n kautta."
 
 #: src/Controller/GuestApiController.php:722
 #: src/Controller/ApiController.php:786
@@ -1410,7 +1410,8 @@ msgstr "[Guest] Sähköpostia lähetettäessä tapahtui virhe."
 msgid ""
 "Thanks for joining {site_title}! You can now log in using the password you "
 "chose."
-msgstr "Voit nyt kirjautua käyttäen valitsemaasi salasanaa."
+msgstr ""
+"Voit nyt kirjautua käyttäen valitsemaasi salasanaa {site_title} sivustolle."
 
 #: src/Controller/Site/AnonymousController.php:454
 msgid ""
@@ -1428,7 +1429,7 @@ msgstr ""
 
 #: src/Controller/Site/AnonymousController.php:483
 msgid "site_title"
-msgstr ""
+msgstr "site_title"
 
 #: src/Controller/Site/AnonymousController.php:519
 msgid ""
@@ -1525,7 +1526,7 @@ msgstr "Vieras: Unohdin salasanan"
 
 #: src/Site/BlockLayout/ForgotPassword.php:72
 msgid "You cannot change your password here."
-msgstr "Salasanaa ei voida vaihtaa täällä"
+msgstr "Salasanaa ei voida vaihtaa täällä."
 
 #: config/module.config.php:276
 msgid "Guests"
